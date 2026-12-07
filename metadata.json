@@ -1,0 +1,6 @@
+{
+  "name": "Duodot",
+  "description": "Duodot — Conversational AI advertising partner that helps small-business owners plan, analyze, create, review, and approve smarter campaigns in plain English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
